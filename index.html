@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>黑夜君临角色图鉴</title>
+    <meta
+      name="description"
+      content="黑夜君临角色图鉴，收录 ELDEN RING NIGHTREIGN 十名 Nightfarer 的官方角色图、能力与中文背景整理。"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="corner-note">魂ass银趴俱乐部</p>
+      <div class="header-media" aria-hidden="true">
+        <img src="assets/images/nightreign-keyart.jpg" alt="">
+      </div>
+      <div class="header-inner">
+        <img class="game-logo" src="assets/images/nightreign-logo.png" alt="ELDEN RING NIGHTREIGN">
+        <div class="title-block">
+          <p class="kicker">Nightfarer Archive</p>
+          <h1>黑夜君临角色图鉴</h1>
+          <p class="intro">收录 10 名渡夜者的官方图、战斗定位与中文背景整理。</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="toolbar" aria-label="图鉴筛选">
+        <button class="filter-button active" type="button" data-filter="all">全部</button>
+        <button class="filter-button" type="button" data-filter="近战">近战</button>
+        <button class="filter-button" type="button" data-filter="远程">远程</button>
+        <button class="filter-button" type="button" data-filter="魔法">魔法</button>
+        <button class="filter-button" type="button" data-filter="支援">支援</button>
+        <button class="filter-button" type="button" data-filter="DLC">DLC</button>
+      </section>
+
+      <section class="catalog" aria-label="角色列表">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Characters</p>
+            <h2>渡夜者名录</h2>
+          </div>
+          <p class="count" id="character-count">10 / 10</p>
+        </div>
+        <div class="card-grid" id="character-grid"></div>
+      </section>
+    </main>
+
+    <aside class="detail-panel" id="detail-panel" aria-hidden="true">
+      <div class="panel-backdrop" data-close-panel></div>
+      <article class="panel-card" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+        <button class="panel-close" type="button" data-close-panel aria-label="关闭详情">×</button>
+        <div class="panel-hero">
+          <img id="panel-image" src="assets/images/wylder.png" alt="追踪者 Wylder 官方角色图">
+        </div>
+        <div class="panel-content">
+          <p class="kicker" id="panel-subtitle"></p>
+          <h2 id="panel-title"></h2>
+          <p class="panel-role" id="panel-role"></p>
+          <p class="panel-story" id="panel-story"></p>
+          <div class="ability-list" id="panel-abilities"></div>
+          <div class="source-block">
+            <h3>资料来源</h3>
+            <ul id="panel-sources"></ul>
+          </div>
+        </div>
+      </article>
+    </aside>
+
+    <footer class="site-footer">
+      <p>本页面为非官方粉丝图鉴。角色名称、图片与设定归 FromSoftware / Bandai Namco Entertainment 所有。</p>
+      <p>结构化资料另存于 <code>data/characters.json</code>。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
